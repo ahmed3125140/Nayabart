@@ -1,0 +1,7 @@
+{
+  "name": "Nayab Art Portfolio & Blog",
+  "description": "An elegant, modern platform for artist Nayab to showcase her digital and traditional masterpieces, complete with an AI-powered artistic descriptor.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
